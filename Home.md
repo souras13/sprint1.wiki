@@ -8,6 +8,7 @@ We have used foam board for 40X40 cm as the base.The rack is fixed on the base .
 Here we used two DC motors which are mounted on the rack and attached with pinion each. With the of rack and DC motor the bot is made to move in horizontal direction in order to traverse all the keys of keyboards.
 
 ###Program
+
 void setup()
 
 {
@@ -45,6 +46,7 @@ void loop()
   digitalWrite(13,LOW);
  
 }
+
 ### Subsystem photo
 
 ![](https://user-images.githubusercontent.com/47130794/57125209-2dafb780-6da6-11e9-8291-40ebfe09c972.PNG)
