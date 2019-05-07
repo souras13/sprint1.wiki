@@ -7,7 +7,7 @@ We have used foam board for 40X40 cm as the base.The rack is fixed on the base .
 ### Interaction aspect details
 Here we used two DC motors which are mounted on the rack and attached with pinion each. With the of rack and DC motor the bot is made to move in horizontal direction in order to traverse all the keys of keyboards.
 
-###Program
+### Program
 
 void setup()
 
@@ -22,6 +22,7 @@ void setup()
   pinMode(13,OUTPUT);
  
  }
+
 void loop()
 
 {
